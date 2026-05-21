@@ -1,0 +1,69 @@
+================================================================================
+  SMART ATTENDANCE SYSTEM - Semester Project Setup (Urdu / English)
+================================================================================
+
+PROJECT LOCATION:
+  C:\Users\Star\SmartAttendanceSystem
+
+DATABASE SERVER:
+  DESKTOP-PK6B2RD\SQLEXPRESS
+
+--------------------------------------------------------------------------------
+STEP 1 - DATABASE (SSMS)
+--------------------------------------------------------------------------------
+1. SQL Server Management Studio (SSMS) kholen
+2. Connect karen: DESKTOP-PK6B2RD\SQLEXPRESS
+3. File open karen: Database\SmartAttendanceDB.sql
+4. Execute (F5) dabayen
+
+Default Login:
+  Username: admin
+  Password: admin123
+
+--------------------------------------------------------------------------------
+STEP 2 - VISUAL STUDIO
+--------------------------------------------------------------------------------
+1. SmartAttendanceSystem.sln open karen
+2. NuGet restore (automatic ya Right-click Solution -> Restore)
+3. Build: Ctrl+Shift+B
+4. Run: F5
+
+Pehli dafa run par app face detection file download kar legi (internet chahiye).
+
+--------------------------------------------------------------------------------
+STEP 3 - PROJECT USE
+--------------------------------------------------------------------------------
+A) Teacher Login -> admin / admin123
+
+B) Student Registration:
+   - Roll No, Name likhen -> Save Student
+   - Camera start -> 15 se zyada face samples capture karen
+   - Train Face Model
+
+C) Mark Attendance:
+   - Subject select karen
+   - Camera start -> student ka face scan -> Mark Attendance
+
+D) Attendance Report:
+   - Date / Subject filter -> CSV export
+
+--------------------------------------------------------------------------------
+FEATURES (Semester)
+--------------------------------------------------------------------------------
+  [x] Teacher Login
+  [x] Student Registration
+  [x] Face Recognition (OpenCV LBPH)
+  [x] Attendance Mark
+  [x] Select Subject
+  [x] Attendance Report
+  [x] SQL Server Database
+
+--------------------------------------------------------------------------------
+AGAR ERROR AAYE
+--------------------------------------------------------------------------------
+- Database error: SQL script dubara run karen, SQL Server service ON karen
+- Connection string change: Helpers\ConnectionSettings.cs edit karen
+- Webcam: Zoom/Teams band karen
+- Face recognize nahi: zyada samples + dubara train
+
+================================================================================
